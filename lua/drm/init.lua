@@ -1,5 +1,6 @@
 local M = {}
 local theme = require("drm.theme")
+local netrw = require("drm.netrw")
 
 M.setup = function()
   vim.cmd("hi clear")
@@ -13,6 +14,7 @@ M.setup = function()
   vim.g.colors_name = "drm"
 
   theme.set_highlights()
+  netrw.set_highlights()
 end
 
 return M
